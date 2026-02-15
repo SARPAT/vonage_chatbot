@@ -2,13 +2,14 @@
   "name": "claude-mcp-chatbot-minimal",
   "version": "1.0.0",
   "description": "Minimal Claude chatbot with MCP support for learning",
-  "main": "chatbot-minimal.js",
+  "main": "chatbot.js",
   "type": "module",
   "scripts": {
-    "start": "node chatbot-minimal.js"
+    "start": "node chatbot.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.27.0",
+    "dotenv": "^16.4.7",
     "@modelcontextprotocol/sdk": "^0.5.0"
   }
 }

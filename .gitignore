@@ -52,6 +52,12 @@ jspm_packages/
 # dotenv environment variables file
 .env
 
+# MCP config with credentials
+mcp-config.json
+
+# Project info (blog source)
+this_project_info.md
+
 # IDE files
 .vscode/
 .idea/
